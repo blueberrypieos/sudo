@@ -7,3 +7,7 @@ Defaults !rootpw, !targetpw, !runaspw
 Defaults secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 root ALL=(ALL) ALL
 %admin ALL=(ALL) ALL
+# The system writes the first folder at each start. Your rules go in the
+# second. The last rule that fits counts.
+@includedir /var/run/sudoers.d
+@includedir /etc/sudoers.d
